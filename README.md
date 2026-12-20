@@ -1,7 +1,21 @@
 # Лаб 16 — Эцсийн нэгтгэсэн даалгавар
 
+## Java болон Maven хувилбар
+
+```text
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment (build 17.0.21.1+2-1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-24.04.1-Ubuntu, mixed mode, sharing)
+[1mApache Maven 3.8.7[m
+Maven home: /usr/share/maven
+Java version: 17.0.21.1, vendor: Ubuntu, runtime: /usr/lib/jvm/java-17-openjdk-amd64
+Default locale: en_US, platform encoding: UTF-8
+OS name: "linux", version: "7.0.0-44-generic", arch: "amd64", family: "unix"
+```
+
+
 **Хичээл:** F.CSA313 — Программ хангамжийн чанарын баталгаа ба тест  
-**Оюутан:** С. Асилан  
+**Оюутан:** Серикбай Асилан
 **Оюутны код:** B232270115  
 **Он:** 2026
 
@@ -127,3 +141,5 @@ GitHub Actions ашиглан Maven build болон тестүүдийг авт
 - `results/direct-push-rejected.txt`
 - `results/mvn-verify-start.txt`
 - `results/pit-start.txt`
+
+- `results/jacoco-start.csv` — JaCoCo-ийн эхний хэмжилтийн үр дүн.
